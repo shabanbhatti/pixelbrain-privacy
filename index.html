@@ -106,18 +106,6 @@
 
   main{flex:1 1 auto;max-width:var(--max-w);}
 
-  .notice{
-    background:var(--panel);
-    border:1px solid var(--panel-line);
-    border-left:3px solid var(--accent);
-    border-radius:6px;
-    padding:18px 20px;
-    font-size:14px;
-    color:var(--text-dim);
-    margin-bottom:48px;
-  }
-  .notice strong{color:var(--text);}
-
   section{
     padding-top:8px;
     margin-bottom:48px;
@@ -196,7 +184,7 @@
 <header class="hero">
   <p class="eyebrow">Privacy Policy</p>
   <h1>PixelBrain</h1>
-  <p>Free AI Photo Editor &amp; Background Removal · Effective June 29, 2026</p>
+  <p>Free AI Photo Editor &amp; Background Removal · Effective September 6, 2026</p>
 </header>
 
 <div class="layout">
@@ -219,14 +207,10 @@
   </nav>
 
   <main>
-    <div class="notice">
-      <strong>Before you publish:</strong> this policy was drafted from the details you described (Google Sign-In, Guest Mode, remove.bg background removal, RevenueCat subscriptions). Swap in your real legal/business name and support email, confirm the remove.bg and analytics details match your actual implementation, and have it reviewed by a legal professional before submitting it to the Play Store.
-    </div>
-
     <section id="intro">
       <span class="frame">No. 01</span>
       <h2>Introduction</h2>
-      <p>PixelBrain ("the app," "we," "us") is a free AI photo editor and background removal application. It currently offers core editing tools such as crop, rotate, and adjustments (contrast, brightness, black point), along with text and image overlays, AI-powered portrait background removal, and AI background removal via remove.bg. PixelBrain is actively evolving — additional AI-powered editing features are planned and will be added in future updates. This Privacy Policy explains what information we collect, how we use it, and the choices you have, and applies to all current and future features of the app.</p>
+      <p>PixelBrain ("the app," "we," "us") is a free AI photo editor and background removal application. It offers core editing tools such as crop, rotate, and adjustments (contrast, brightness, black point, sharpness), along with text and image overlays, filters, on-device background removal, and a premium AI background removal option powered by remove.bg. Basic background removal, filters, and editing tools work fully offline in Guest Mode at no cost. PixelBrain is actively evolving — additional AI-powered editing features are planned and will be added in future updates. This Privacy Policy explains what information we collect, how we use it, and the choices you have, and applies to all current and future features of the app.</p>
       <p class="dim">By using PixelBrain, you agree to the collection and use of information as described in this policy.</p>
     </section>
 
@@ -234,8 +218,8 @@
       <span class="frame">No. 02</span>
       <h2>Information we collect</h2>
 
-      <h3>Guest Mode <span class="tag">offline · no account</span></h3>
-      <p>If you use PixelBrain as a guest, we do not collect any personal information. Guest Mode works fully offline and does not require an internet connection or a sign-in.</p>
+      <h3>Guest Mode <span class="tag">offline · no account · free</span></h3>
+      <p>If you use PixelBrain as a guest, we do not collect any personal information. Guest Mode works fully offline and does not require an internet connection or a sign-in. This includes free, on-device background removal, filters, and standard editing tools (crop, rotate, adjustments, text and image overlays) — none of this requires your photo to leave your device.</p>
 
       <h3>Continue with Google <span class="tag">online · account-based</span></h3>
       <p>If you sign in with Google, we receive basic profile information from your Google account, limited to:</p>
@@ -246,10 +230,10 @@
       <p class="dim">We use Google Sign-In only for authentication and do not request access to your Gmail, contacts, or other Google data beyond your basic profile.</p>
 
       <h3>Photos and images you edit</h3>
-      <p>When you select a photo to edit, it is processed on your device for standard editing tools (crop, rotate, adjustments, text, image overlays). When you use the AI background removal feature, the selected image is sent securely to our background-removal provider for processing and returned to your device. We do not use your photos for any purpose other than performing the edit you requested, and we do not store copies of your photos on our servers beyond what's needed to complete that processing.</p>
+      <p>Standard editing tools (crop, rotate, adjustments, filters, text and image overlays) and basic background removal are processed entirely on your device and never uploaded anywhere. When you use the premium AI background removal feature, the selected image is sent securely to remove.bg for processing and returned to your device. We do not use your photos for any purpose other than performing the edit you requested, and we do not store copies of your photos on our servers beyond what's needed to complete that processing.</p>
 
       <h3>Subscription and purchase information</h3>
-      <p>If you purchase a Pro or Elite plan, your purchase is processed through Google Play Billing and managed with the help of RevenueCat. We receive your subscription status and plan details so we can grant the correct features and credits — we never see or store your payment card details.</p>
+      <p>PixelBrain offers a single Pro subscription, available as a Monthly or Yearly plan, which unlocks additional AI credits each billing cycle. Purchases are processed and billed through Google Play Billing, and subscription status and entitlements are managed with the help of RevenueCat so we can grant the correct plan, features, and credits to your account. We never see or store your payment card details — all payment processing is handled directly by Google Play.</p>
 
       <h3>Device and usage information</h3>
       <p class="dim">Like most apps, we may automatically collect limited technical information such as device model, operating system version, app version, and crash or error logs, to help us maintain stability and fix bugs. This information is not used to identify you personally.</p>
@@ -261,7 +245,7 @@
       <ul>
         <li>To provide and operate the app's editing and background-removal features</li>
         <li>To authenticate you when you sign in with Google</li>
-        <li>To manage your subscription plan and credit balance</li>
+        <li>To manage your Pro subscription (Monthly or Yearly) and credit balance</li>
         <li>To maintain, troubleshoot, and improve app performance</li>
         <li>To communicate important updates about the app or your account</li>
         <li>To detect, prevent, and address technical issues or misuse</li>
@@ -274,9 +258,9 @@
       <p>PixelBrain relies on a small number of trusted service providers to operate certain features. Each provider only receives the minimum information needed to perform its function:</p>
       <ul>
         <li><strong>Google Sign-In</strong> — used for authentication when you choose "Continue with Google." Governed by Google's own privacy policy.</li>
-        <li><strong>remove.bg</strong> — used to process images for the AI background-removal feature. Images are transmitted securely for processing and are not retained by PixelBrain beyond completing the request.</li>
-        <li><strong>RevenueCat</strong> — used to manage subscriptions, plans, and credit entitlements across the Pro and Elite tiers.</li>
-        <li><strong>Google Play Billing</strong> — used to process in-app purchases and subscription payments.</li>
+        <li><strong>remove.bg</strong> — used to process images for the premium AI background-removal feature. Images are transmitted securely for processing and are not retained by PixelBrain beyond completing the request.</li>
+        <li><strong>RevenueCat</strong> — used to manage your Pro subscription (Monthly or Yearly) and credit entitlements.</li>
+        <li><strong>Google Play Billing</strong> — used to process in-app purchases and subscription payments. All payment details are handled directly by Google Play; PixelBrain never receives your card information.</li>
       </ul>
       <p class="dim">We encourage you to review each provider's own privacy policy for details on how they handle data.</p>
     </section>
@@ -285,9 +269,9 @@
       <span class="frame">No. 05</span>
       <h2>Storage &amp; retention</h2>
       <ul>
-        <li>Guest Mode activity and edited photos stay on your device and are never uploaded to us.</li>
+        <li>Guest Mode activity, on-device background removal, and edited photos stay on your device and are never uploaded to us.</li>
         <li>Account information (name, optional photo) is retained for as long as your account is active.</li>
-        <li>Images sent for AI background removal are processed and returned, then deleted from our processing pipeline; they are not kept in long-term storage.</li>
+        <li>Images sent for premium AI background removal (via remove.bg) are processed and returned, then deleted from our processing pipeline; they are not kept in long-term storage.</li>
         <li>Subscription and credit records are retained for as long as needed to manage your plan and for standard accounting purposes.</li>
       </ul>
     </section>
@@ -302,10 +286,10 @@
       <span class="frame">No. 07</span>
       <h2>Your choices</h2>
       <ul>
-        <li><strong>Use Guest Mode</strong> at any time for a fully offline, account-free experience.</li>
-        <li><strong>Request deletion</strong> of your account and associated data by contacting us (see below).</li>
+        <li><strong>Use Guest Mode</strong> at any time for a fully offline, account-free experience with free background removal, filters, and editing tools.</li>
+        <li><strong>Delete your account</strong> directly from the app's Settings/Profile screen at any time — this permanently removes your account and associated data. You can also request deletion by contacting us (see below).</li>
         <li><strong>Revoke access</strong> granted to PixelBrain at any time from your Google Account settings.</li>
-        <li><strong>Manage or cancel</strong> your subscription directly through Google Play's subscription settings.</li>
+        <li><strong>Manage or cancel</strong> your Pro subscription directly through Google Play's subscription settings.</li>
       </ul>
     </section>
 
@@ -343,7 +327,7 @@
 </div>
 
 <footer>
-  PixelBrain — Free AI Photo Editor &amp; Background Removal · Privacy Policy · Last updated June 29, 2026
+  PixelBrain — Free AI Photo Editor &amp; Background Removal · Privacy Policy · Last updated September 6, 2026
 </footer>
 
 </body>
